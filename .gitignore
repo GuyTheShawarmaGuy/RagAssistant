@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Local files
+unnecessary/
+
+# Data & local state
+data/
+*.csv
+.ingest_progress.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Vercel
+.vercel/

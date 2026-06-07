@@ -1,0 +1,5 @@
+# Runtime dependencies for the Vercel serverless functions (kept minimal
+# so cold starts stay fast). Heavy ingestion-only deps live in
+# requirements-dev.txt and are never deployed.
+openai>=1.40,<3
+pinecone>=5,<8
