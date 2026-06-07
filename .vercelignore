@@ -1,0 +1,10 @@
+# Keep the serverless bundle small: only api/ + rag_core/ + requirements.txt
+# are needed in production.
+data/
+*.csv
+tests/
+scripts/
+.ingest_progress.json
+requirements-dev.txt
+*.md
+.env

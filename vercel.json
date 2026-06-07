@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/*.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/", "dest": "/api/index.py" },
+    { "src": "/api/stats", "dest": "/api/stats.py" },
+    { "src": "/api/prompt", "dest": "/api/prompt.py" }
+  ]
+}
